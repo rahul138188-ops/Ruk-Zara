@@ -1,0 +1,6 @@
+.venv
+.env
+**/__pycache__
+models/whisper
+models/qwen
+models/emotion

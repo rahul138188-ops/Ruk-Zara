@@ -1,0 +1,16 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+websockets>=12,<16
+pydantic>=2.8,<3
+numpy==1.26.4
+faster-whisper==1.2.1
+ctranslate2>=4.5,<5
+av>=12,<19
+filelock>=3.12,<5
+huggingface-hub>=0.32,<1
+python-dotenv==1.1.1
+omegaconf==2.3.0
+PyYAML>=6,<7
+httpx==0.28.1
+# setup.ps1 also installs the official CPU PyTorch wheel and a prebuilt llama.cpp binding.
+

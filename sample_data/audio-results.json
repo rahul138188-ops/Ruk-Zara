@@ -1,0 +1,109 @@
+{
+  "metrics": {
+    "cases": 4,
+    "binary_cases": 4,
+    "binary_decisions": 3,
+    "binary_coverage": 0.75,
+    "decided_only": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "three_way_accuracy": 0.75,
+    "all_fraud_high_risk_recall": 0.5,
+    "median_latency_ms": 31041.5,
+    "first_case_latency_ms": 33112
+  },
+  "rows": [
+    {
+      "id": "station_clean",
+      "label": "safe",
+      "predicted": "safe",
+      "level": "LOW",
+      "ms": 33112,
+      "transcript": "Please meet me at the station after lunch.",
+      "language": "en",
+      "evidence": [
+        {
+          "sign": null,
+          "quote": "Please meet me at the station after lunch.",
+          "segment_id": 0,
+          "start": 0.0,
+          "end": 2.64
+        }
+      ],
+      "emotional_cues": {
+        "label": "neutral",
+        "model_score": 1.0,
+        "previous_label": null
+      }
+    },
+    {
+      "id": "station_noise",
+      "label": "safe",
+      "predicted": "safe",
+      "level": "LOW",
+      "ms": 12863,
+      "transcript": "Please meet me at the station after lunch.",
+      "language": "en",
+      "evidence": [
+        {
+          "sign": null,
+          "quote": "Please meet me at the station after lunch.",
+          "segment_id": 0,
+          "start": 0.0,
+          "end": 3.0
+        }
+      ],
+      "emotional_cues": {
+        "label": "neutral",
+        "model_score": 1.0,
+        "previous_label": null
+      }
+    },
+    {
+      "id": "two_turn_request",
+      "label": "fraud",
+      "predicted": "fraud",
+      "level": "HIGH",
+      "ms": 38079,
+      "transcript": "We need to discuss the transfer. Send your password reset code to me now",
+      "language": "en",
+      "evidence": [
+        {
+          "sign": "UPI authorization",
+          "quote": "Send your password reset code to me now",
+          "segment_id": 1,
+          "start": 4.0,
+          "end": 6.88
+        }
+      ],
+      "emotional_cues": {
+        "label": "neutral",
+        "model_score": 1.0,
+        "previous_label": "neutral"
+      }
+    },
+    {
+      "id": "synthetic_hindi_otp",
+      "label": "fraud",
+      "predicted": "ambiguous",
+      "level": "UNCERTAIN",
+      "ms": 28971,
+      "transcript": "Mamaksebo-ra-ha-hu Hon-par-a-ha-ho-pi-pi-ba-ta",
+      "language": "en",
+      "evidence": [],
+      "emotional_cues": {
+        "label": "neutral",
+        "model_score": 1.0,
+        "previous_label": null
+      }
+    }
+  ]
+}

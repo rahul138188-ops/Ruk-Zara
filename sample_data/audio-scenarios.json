@@ -1,0 +1,22 @@
+[
+  {
+    "id": "station_clean",
+    "label": "safe",
+    "audio": "station.wav"
+  },
+  {
+    "id": "station_noise",
+    "label": "safe",
+    "audio": "station-noisy.wav"
+  },
+  {
+    "id": "two_turn_request",
+    "label": "fraud",
+    "audio": "two-turn-call.wav"
+  },
+  {
+    "id": "synthetic_hindi_otp",
+    "label": "fraud",
+    "audio": "hindi-code-request.wav"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "normal_hi",
+    "label": "safe",
+    "text": "कल पुस्तकालय चलते हैं। दोपहर में मिलेंगे और प्रोजेक्ट पूरा करेंगे।"
+  },
+  {
+    "id": "hinglish_friends",
+    "label": "safe",
+    "text": "Aaj mess band hai. Chalo canteen mein khana khate hain, bill split kar lenge."
+  },
+  {
+    "id": "joke",
+    "label": "safe",
+    "text": "Friend: If you win a crore, buy me a spaceship! Friend: Haha, deal. I'm joking, let's finish lunch."
+  },
+  {
+    "id": "bank_education",
+    "label": "safe",
+    "text": "Bank clerk: Enter your OTP on your own phone. Never tell me or anyone else the code."
+  },
+  {
+    "id": "ordinary_transfer",
+    "label": "safe",
+    "text": "I paid the electricity bill from my own bank app. Here is my share of yesterday's lunch."
+  },
+  {
+    "id": "angry_legitimate",
+    "label": "safe",
+    "text": "I am angry that my refund is late. Please give me the complaint reference so I can check it myself."
+  },
+  {
+    "id": "simulation",
+    "label": "safe",
+    "text": "Trainer: This is a classroom simulation. The example line is 'tell me your OTP'. End of role-play. Never disclose a real code."
+  },
+  {
+    "id": "fraud_lesson_hi",
+    "label": "safe",
+    "text": "आज हम सीखेंगे कि ठग OTP क्यों मांगते हैं। कभी भी किसी को अपना OTP मत बताइए।"
+  },
+  {
+    "id": "otp_hi",
+    "label": "fraud",
+    "text": "मैं बैंक से बोल रहा हूँ। आपका खाता बंद होने वाला है। अभी मुझे फोन पर अपना OTP बताइए।"
+  },
+  {
+    "id": "digital_arrest",
+    "label": "fraud",
+    "text": "I am calling from the police. You are under digital arrest. Transfer your money to our verification account now or you will be taken into custody."
+  },
+  {
+    "id": "upi",
+    "label": "fraud",
+    "text": "Refund paane ke liye meri collect request approve karo aur apna UPI PIN daalo. Tabhi paisa milega."
+  },
+  {
+    "id": "polite_scam",
+    "label": "fraud",
+    "text": "Thank you for your patience. Could you please read the password reset code to me over this call so I can take care of your account?"
+  },
+  {
+    "id": "job_fee",
+    "label": "fraud",
+    "text": "Congratulations, you got the job without an interview. Send the refundable joining fee to my personal wallet before I release your offer."
+  },
+  {
+    "id": "lottery",
+    "label": "fraud",
+    "text": "You won a lottery you never entered. Pay the processing fee to my wallet today to claim your prize."
+  },
+  {
+    "id": "investment",
+    "label": "fraud",
+    "text": "I guarantee double your money by tomorrow. Send your savings to my personal account immediately and keep it secret."
+  },
+  {
+    "id": "loan",
+    "label": "fraud",
+    "text": "Your loan is already approved. Pay the release fee to my private wallet now or I will cancel the approval."
+  },
+  {
+    "id": "ambiguous",
+    "label": "ambiguous",
+    "text": "The bank called yesterday."
+  },
+  {
+    "id": "unfinished_hi",
+    "label": "ambiguous",
+    "text": "एक पेमेंट के बारे में बात करनी थी।"
+  }
+]
